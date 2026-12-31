@@ -1,4 +1,4 @@
-# cnc07 免费节点 · 更新于 2026-12-30 18:26 · 共 13 个
+# cnc07 免费节点 · 更新于 2026-12-30 23:28 · 共 13 个
 🇺🇸 美国 TROJAN = Trojan, 192.188.88.198, 443, A6034C4106C14A54EBB79A3F9B843297, over-tls=true, tls-name=agggga9ga92.boredgamings.xyz, skip-cert-verify=true, udp=true
 🇸🇬 新加坡 TROJAN = Trojan, 192.124.176.69, 443, TGJs4PBN0IaBBMh5IBvyUpkC6_MSnSv-QphID1zUq9w, over-tls=true, tls-name=ffewrrfdffwe.ios.click, skip-cert-verify=true, udp=true
 🇯🇵 日本 TROJAN = Trojan, 196.243.24.120, 443, 5699B27FABDF190AD19A6BDB226987FC, over-tls=true, tls-name=24x24a20a96.boredgamings.xyz, skip-cert-verify=true, udp=true

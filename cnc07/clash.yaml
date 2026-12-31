@@ -1,4 +1,4 @@
-# cnc07 免费节点 · 更新于 2026-12-30 18:26 · 共 13 个
+# cnc07 免费节点 · 更新于 2026-12-30 23:28 · 共 13 个
 proxies:
   - {name: "🇺🇸 美国 TROJAN", type: trojan, server: 192.188.88.198, port: 443, password: "A6034C4106C14A54EBB79A3F9B843297", sni: agggga9ga92.boredgamings.xyz, skip-cert-verify: true, udp: true}
   - {name: "🇸🇬 新加坡 TROJAN", type: trojan, server: 192.124.176.69, port: 443, password: "TGJs4PBN0IaBBMh5IBvyUpkC6_MSnSv-QphID1zUq9w", sni: ffewrrfdffwe.ios.click, skip-cert-verify: true, udp: true}
